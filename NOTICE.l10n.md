@@ -4,7 +4,7 @@
 
 - Project: **huashu-art-motion** — https://github.com/alchaincyf/huashu-art-motion
 - Author: alchaincyf (花叔 · 花生)
-- License: MIT (`LICENSE`, unchanged). Upstream exceptions remain in force: the Arphic Public License stroke data in `reference_films/spacex/spacex_wb/assets/strokes.js`, the SIL OFL fonts in `scripts/engine/lib/fonts/`, the original author's character art and frames, and the unofficial Clawd fan demo are not covered by MIT (see the upstream `README.md`, section 许可证).
+- License: MIT (`LICENSE`, unchanged). Upstream exceptions remain in force: the Arphic Public License stroke data in `reference_films/spacex/spacex_wb/assets/strokes.js`, the SIL OFL fonts in `scripts/engine/lib/fonts/`, the original author's character art and frames, and the unofficial Clawd fan demo are not covered by MIT (see the upstream `README.md`, section License).
 - Upstream history is kept as is; this repository tracks it as the `upstream` remote and merges `upstream/main`.
 
 "huashu" and "花叔" are the original author's personal brand. ArtMotion Kit does not use them as its name or logo and is not affiliated with or endorsed by the original author.

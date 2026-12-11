@@ -1,6 +1,6 @@
 <div align="center">
 
-**English** | [한국어](../README.ko.md) | [原版 (简体中文)](https://github.com/alchaincyf/huashu-art-motion)
+**English** | [한국어](../README.ko.md) | [Upstream](https://github.com/alchaincyf/huashu-art-motion)
 
 # ArtMotion Kit
 
@@ -70,6 +70,6 @@ Reproduce the demo: copy `scripts/engine` to a project folder after `apply.sh`, 
 
 - Code and docs: MIT, © 2026 alchaincyf (花叔 · 花生), see [LICENSE](../LICENSE). Localization layer: MIT, © 2026 neulketing.
 - Fonts keep their SIL OFL 1.1 licenses (`scripts/engine/lib/fonts/LICENSES.md`, `l10n/fonts/OFL-*.txt`).
-- The upstream exceptions still apply: the Arphic-licensed stroke data, the original author's character art and the Clawd fan demo are not covered by MIT. See the upstream [README](../README.md#许可证).
+- The upstream exceptions still apply: the Arphic-licensed stroke data, the original author's character art and the Clawd fan demo are not covered by MIT. See the upstream [README](../README.md#license).
 
 ArtMotion Kit is an independent localization. It is not affiliated with or endorsed by the original author.

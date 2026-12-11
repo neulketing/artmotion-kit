@@ -1,6 +1,6 @@
 <div align="center">
 
-[English](.github/README.md) | **한국어** | [原版 (简体中文)](https://github.com/alchaincyf/huashu-art-motion)
+[English](.github/README.md) | **한국어** | [원본](https://github.com/alchaincyf/huashu-art-motion)
 
 # ArtMotion Kit
 
@@ -99,6 +99,6 @@ l10n/apply.sh ko
 
 - 코드와 문서: MIT, © 2026 alchaincyf (花叔 · 花生), [LICENSE](LICENSE). 현지화 층: MIT, © 2026 neulketing.
 - 글꼴은 각자의 SIL OFL 1.1을 따릅니다(`scripts/engine/lib/fonts/LICENSES.md`, `l10n/fonts/OFL-*.txt`).
-- 원본의 예외 조항은 그대로입니다. Arphic 라이선스 필순 데이터, 원작자 캐릭터 그림, Clawd 팬 데모는 MIT에 포함되지 않습니다. 원본 [README](README.md#许可证) 참고.
+- 원본의 예외 조항은 그대로입니다. Arphic 라이선스 필순 데이터, 원작자 캐릭터 그림, Clawd 팬 데모는 MIT에 포함되지 않습니다. 원본 [README](README.md#license) 참고.
 
 ArtMotion Kit은 독립적인 현지화판이며 원작자와 제휴하거나 보증을 받은 관계가 아닙니다.
